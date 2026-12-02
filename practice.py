@@ -15,11 +15,11 @@ class Card(PaymentProcessor):
       self.amout=amount
       print("amount is pay by card",amount)
   
-upi=payByUpi()
-card=payBycards()
+payByUpi=Upi()
+payBycards=Card()
   
-upi.pay(3000)
-card.pay(500)
+payByUpi.pay(3000)
+payBycards.pay(500)
 
 
 # 1
