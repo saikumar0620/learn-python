@@ -47,10 +47,17 @@
 # paybyUpi.pay(100)
 
 
-numbers = [1, 2, 3, 4, 5, 6]
+# numbers = [1, 2, 3, 4, 5, 6]
 
-even_squares=[]
-for n in numbers:
-  if n % 2 == 0:
-    even_squares.append(n**2)
-print(even_squares)
+# even_squares=[]
+# for n in numbers:
+#   if n % 2 == 0:
+#     even_squares.append(n**2)
+# print(even_squares)
+
+#   difference between args and kwargs
+def student_details(*student_name, **student_details):
+    print("Positional arguments:", student_name)
+    print("Keyword arguments:", student_details)
+RollNO1=student_details("John", "Doe", age=20, grade="A")
+
