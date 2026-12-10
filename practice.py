@@ -23,33 +23,33 @@
 
 
 # # # 1
-from abc import ABC,abstractmethod
+# from abc import ABC,abstractmethod
 
-class PaymentProcessor(ABC):
-  @abstractmethod
-  def pay(self,amount):
-    pass
+# class PaymentProcessor(ABC):
+#   @abstractmethod
+#   def pay(self,amount):
+#     pass
   
-class Upi(PaymentProcessor):
-  def pay(self,amount):
-      self.amount=amount
-      print("amount is pay by upi : ", amount)
+# class Upi(PaymentProcessor):
+#   def pay(self,amount):
+#       self.amount=amount
+#       print("amount is pay by upi : ", amount)
   
-class Card(PaymentProcessor):
-  def pay(self,amount):
-      self.amout=amount
-      print("amount is pay by card",amount)
+# class Card(PaymentProcessor):
+#   def pay(self,amount):
+#       self.amout=amount
+#       print("amount is pay by card",amount)
       
-class Checkout:
-    def __init__(self, processor: PaymentProcessor):  # depends on abstraction
-        self.processor = processor
+# class Checkout:
+#     def __init__(self, processor: PaymentProcessor):  # depends on abstraction
+#         self.processor = processor
 
-    def pay(self, amount):
-        self.processor.pay(amount)
+#     def pay(self, amount):
+#         self.processor.pay(amount)
 
-# Swap freely — Checkout never changes
-Checkout(Card()).pay(80)
-Checkout(Upi()).pay(100)   
+# # Swap freely — Checkout never changes
+# Checkout(Card()).pay(80)
+# Checkout(Upi()).pay(100)   
   
 # paybyCard=Card()
 # paybyUpi=Upi()
@@ -73,3 +73,13 @@ Checkout(Upi()).pay(100)
 #     print("Keyword arguments:", student_details)
 # RollNO1=student_details("John", "Doe", age=20, grade="A")
 
+
+
+#  diff between list and tuple 
+
+list1 = [1, 2, 3, 4, 5]
+tuple1 = (1, 2, 3, 4, 5)
+list1[0]=6
+# tuple1[2]=0
+print(list1)
+# print(tuple1)
