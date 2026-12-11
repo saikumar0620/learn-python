@@ -75,11 +75,11 @@
 
 
 
-#  diff between list and tuple 
+#  
+class Computer:
+  def configuration(self):
+    print("M4 , 13 inch , 16Gb ram ")
+    
+com1=Computer()
+Computer.configuration(com1)
 
-list1 = [1, 2, 3, 4, 5]
-tuple1 = (1, 2, 3, 4, 5)
-list1[0]=6
-# tuple1[2]=0
-print(list1)
-# print(tuple1)
