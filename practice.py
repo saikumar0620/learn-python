@@ -76,10 +76,6 @@
 
 
 #  
-class Computer:
-  def configuration(self):
-    print("M4 , 13 inch , 16Gb ram ")
-    
-com1=Computer()
-Computer.configuration(com1)
-
+tup1 = (1, 2, 3, 4, 5)
+tup_mod=tup1.__add__((6,7,8))
+print(tup_mod)
